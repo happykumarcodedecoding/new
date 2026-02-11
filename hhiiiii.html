@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India-EU FTA: Comprehensive MCQ Assessment</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .serif { font-family: 'Playfair Display', serif; }
+        .question-card { transition: all 0.3s ease; }
+        .question-card:hover { transform: translateY(-2px); box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1); }
+        .option-label { cursor: pointer; transition: all 0.2s; }
+        .option-label:hover { background-color: #f3f4f6; }
+        input[type="radio"]:checked + .option-text { color: #2563eb; font-weight: 600; }
+        .correct { background-color: #dcfce7; border-color: #22c55e; }
+        .incorrect { background-color: #fee2e2; border-color: #ef4444; }
+        .progress-bar { transition: width 0.5s ease; }
+        
+        /* Welcome Screen Animations */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-fade-in-up { animation: fadeInUp 0.8s ease-out forwards; }
+        .animate-pulse-slow { animation: pulse 2s infinite; }
+        .animate-float { animation: float 3s ease-in-out infinite; }
+        
+        /* Gradient Background */
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .gradient-bg-2 {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+        
+        /* Glass Effect */
+        .glass {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+
+    <!-- WELCOME SCREEN -->
+    <div id="welcomeScreen" class="fixed inset-0 gradient-bg z-50 flex items-center justify-center p-4">
+        <div class="max-w-2xl w-full animate-fade-in-up">
+            <!-- Decorative Elements -->
+            <div class="absolute top-10 left-10 w-20 h-20 bg-white/10 rounded-full blur-xl animate-float"></div>
+            <div class="absolute bottom-10 right-10 w-32 h-32 bg-white/10 rounded-full blur-xl animate-float" style="animation-delay: 1s;"></div>
+            
+            <!-- Main Card -->
+            <div class="glass rounded-3xl p-8 md:p-12 text-center text-white shadow-2xl relative overflow-hidden">
+                <!-- Top Decoration -->
+                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-yellow-400 via-pink-500 to-cyan-500"></div>
+                
+                <!-- Greeting -->
+                <div class="mb-6">
+                    <span class="text-6xl mb-4 block animate-float">👋</span>
+                    <h1 class="text-5xl md:text-6xl font-bold mb-2 tracking-tight">Hello!</h1>
+                    <p class="text-xl text-white/80">Welcome to your learning journey</p>
+                </div>
+
+                <!-- Introduction -->
+                <div class="bg-white/10 rounded-2xl p-6 mb-8 backdrop-blur-sm">
+                    <h2 class="text-2xl font-bold mb-4 text-yellow-300">🎓 KIETIENS</h2>
+                    <p class="text-lg leading-relaxed text-white/90">
+                        Test your knowledge on the <strong>India-EU Free Trade Agreement</strong> with 100 comprehensive multiple-choice questions. Master the details of this historic trade deal that creates the world's largest free trade zone.
+                    </p>
+                </div>
+
+                <!-- Features -->
+                <div class="grid grid-cols-3 gap-4 mb-8 text-sm">
+                    <div class="bg-white/10 rounded-xl p-3">
+                        <div class="text-2xl mb-1">📚</div>
+                        <div class="font-semibold">100 Questions</div>
+                    </div>
+                    <div class="bg-white/10 rounded-xl p-3">
+                        <div class="text-2xl mb-1">⏱️</div>
+                        <div class="font-semibold">Self-Paced</div>
+                    </div>
+                    <div class="bg-white/10 rounded-xl p-3">
+                        <div class="text-2xl mb-1">📊</div>
+                        <div class="font-semibold">Instant Results</div>
+                    </div>
+                </div>
+
+                <!-- Start Button -->
+                <button onclick="startQuiz()" class="group relative inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-white transition-all duration-200 bg-white/20 border-2 border-white/40 rounded-full hover:bg-white/30 hover:border-white/60 hover:scale-105 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-white/50 animate-pulse-slow">
+                    <span class="mr-2">Click to Start Questions</span>
+                    <svg class="w-5 h-5 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                    </svg>
+                </button>
+
+                <!-- Dedication -->
+                <div class="mt-8 pt-6 border-t border-white/20">
+                    <p class="text-white/70 text-sm mb-2 italic serif">Crafted with ❤️ for</p>
+                    <p class="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 to-pink-300 serif">
+                        My Beloved Brother Rocky
+                    </p>
+                    <p class="text-white/60 text-sm mt-2">— Happy Kumar</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN QUIZ INTERFACE (Hidden Initially) -->
+    <div id="quizInterface" class="hidden">
+        <!-- Header -->
+        <header class="bg-gradient-to-r from-blue-900 to-indigo-900 text-white sticky top-0 z-40 shadow-lg">
+            <div class="container mx-auto px-4 py-4">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h1 class="text-2xl font-bold">India-EU FTA Assessment</h1>
+                        <p class="text-blue-200 text-sm">100 Questions | For Rocky 🎯</p>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-2xl font-bold" id="scoreDisplay">0/100</div>
+                        <div class="text-sm text-blue-200">Score</div>
+                    </div>
+                </div>
+                <div class="mt-4 bg-blue-800 rounded-full h-2 overflow-hidden">
+                    <div class="progress-bar bg-green-400 h-full w-0" id="progressBar"></div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Controls -->
+        <div class="container mx-auto px-4 py-6">
+            <div class="bg-white rounded-lg shadow-md p-4 mb-6 flex flex-wrap gap-4 justify-between items-center">
+                <div class="flex gap-2">
+                    <button onclick="showAll()" class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition">All Questions</button>
+                    <button onclick="showUnanswered()" class="px-4 py-2 bg-yellow-600 text-white rounded-lg hover:bg-yellow-700 transition">Unanswered</button>
+                    <button onclick="showReview()" class="px-4 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition">Marked</button>
+                </div>
+                <div class="flex gap-2">
+                    <button onclick="submitQuiz()" class="px-6 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 transition font-bold">Submit Assessment</button>
+                    <button onclick="showWelcome()" class="px-4 py-2 bg-gray-600 text-white rounded-lg hover:bg-gray-700 transition">Home</button>
+                </div>
+            </div>
+
+            <!-- Questions Container -->
+            <div id="questionsContainer" class="space-y-4">
+                <!-- Questions will be injected here -->
+            </div>
+
+            <!-- Results Modal -->
+            <div id="resultsModal" class="hidden fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center p-4">
+                <div class="bg-white rounded-2xl shadow-2xl max-w-2xl w-full p-8 transform transition-all">
+                    <h2 class="text-3xl font-bold text-center mb-4">Assessment Complete! 🎉</h2>
+                    <div class="text-center mb-6">
+                        <div class="text-6xl font-bold text-blue-600 mb-2" id="finalScore">0%</div>
+                        <p class="text-gray-600" id="resultMessage">Keep learning!</p>
+                    </div>
+                    <div class="grid grid-cols-3 gap-4 mb-6 text-center">
+                        <div class="bg-green-100 p-4 rounded-lg">
+                            <div class="text-2xl font-bold text-green-700" id="correctCount">0</div>
+                            <div class="text-sm text-green-600">Correct</div>
+                        </div>
+                        <div class="bg-red-100 p-4 rounded-lg">
+                            <div class="text-2xl font-bold text-red-700" id="incorrectCount">0</div>
+                            <div class="text-sm text-red-600">Incorrect</div>
+                        </div>
+                        <div class="bg-gray-100 p-4 rounded-lg">
+                            <div class="text-2xl font-bold text-gray-700" id="unansweredCount">0</div>
+                            <div class="text-sm text-gray-600">Unanswered</div>
+                        </div>
+                    </div>
+                    <div class="bg-blue-50 p-4 rounded-lg mb-6 text-center">
+                        <p class="text-blue-800 font-semibold">Dedicated to Rocky with ❤️</p>
+                        <p class="text-blue-600 text-sm">— Happy Kumar</p>
+                    </div>
+                    <button onclick="closeResults()" class="w-full py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition font-bold">Review Answers</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="bg-gray-800 text-white py-6 mt-12">
+            <div class="container mx-auto px-4 text-center">
+                <p class="text-lg font-semibold mb-2">Made with ❤️ by Happy Kumar</p>
+                <p class="text-gray-400 text-sm">For my beloved brother Rocky | Keep learning, keep growing! 🚀</p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Question Bank - 100 Questions on India-EU FTA
+        const questions = [
+            // HISTORY & NEGOTIATIONS (1-15)
+            {
+                id: 1,
+                question: "When were the India-EU FTA negotiations originally launched?",
+                options: ["2005", "2007", "2010", "2013"],
+                correct: 1,
+                explanation: "India and the EU entered negotiations on a Free Trade Agreement in 2007."
+            },
+            {
+                id: 2,
+                question: "Why did the original India-EU FTA negotiations stall in 2013?",
+                options: ["Economic recession", "Patent protection, data security and Mode 4 access disputes", "Brexit", "Change in EU leadership"],
+                correct: 1,
+                explanation: "Talks stalled in 2013 over patent protection, data security and the right of Indian professionals to work in Europe."
+            },
+            {
+                id: 3,
+                question: "When were the India-EU FTA negotiations relaunched?",
+                options: ["June 2020", "June 2022", "March 2023", "January 2025"],
+                correct: 1,
+                explanation: "On June 17, 2022, India and the EU relaunched negotiations for an FTA."
+            },
+            {
+                id: 4,
+                question: "How many chapters does the India-EU FTA encompass?",
+                options: ["15", "23", "27", "32"],
+                correct: 1,
+                explanation: "The FTA negotiations encompass 23 chapters covering various policy areas."
+            },
+            {
+                id: 5,
+                question: "What was the publicly declared target year for concluding the FTA?",
+                options: ["2023", "2024", "2025", "2026"],
+                correct: 2,
+                explanation: "With a publicly declared target of concluding the FTA by the end of 2025, negotiations were accelerated."
+            },
+            {
+                id: 6,
+                question: "When was the India-EU FTA finally concluded?",
+                options: ["January 27, 2025", "January 27, 2026", "February 1, 2026", "December 31, 2025"],
+                correct: 1,
+                explanation: "The landmark India-EU Free Trade Agreement was concluded on January 27, 2026."
+            },
+            {
+                id: 7,
+                question: "How many rounds of negotiations were held before the FTA was concluded?",
+                options: ["10", "12", "14", "16"],
+                correct: 2,
+                explanation: "India and the EU concluded their 14th round of negotiations in Brussels before finalizing the deal."
+            },
+            {
+                id: 8,
+                question: "What approach did the parties agree to pursue in May 2025?",
+                options: ["Single-stage comprehensive deal", "Two-stage approach", "Sector-by-sector approach", "Regional pilot approach"],
+                correct: 1,
+                explanation: "According to PTI, the partners agreed to pursue a two-stage approach to finalize the deal."
+            },
+            {
+                id: 9,
+                question: "How many chapters were closed by July 2025?",
+                options: ["5", "7", "11", "15"],
+                correct: 1,
+                explanation: "At the 12th round of FTA negotiations held in Brussels on July 7, the two sides reached agreement on seven out of the 23 chapters."
+            },
+            {
+                id: 10,
+                question: "Which EU official called the India-EU deal the 'mother of all deals'?",
+                options: ["Charles Michel", "Ursula von der Leyen", "Josep Borrell", "Christine Lagarde"],
+                correct: 1,
+                explanation: "European Commission President Ursula von der Leyen said, 'We have delivered the mother of all deals.'"
+            },
+            {
+                id: 11,
+                question: "What was the main geopolitical driver for concluding the FTA in 2026?",
+                options: ["China's economic rise", "US trade tensions with both parties", "Brexit aftermath", "Russia-Ukraine war"],
+                correct: 1,
+                explanation: "The sudden momentum was driven by geopolitics - both India and EU faced unpredictable US trade politics under the Trump administration."
+            },
+            {
+                id: 12,
+                question: "Which Indian Prime Minister was in office when the FTA was concluded?",
+                options: ["Manmohan Singh", "Narendra Modi", "Rahul Gandhi", "Amit Shah"],
+                correct: 1,
+                explanation: "Indian Prime Minister Narendra Modi stated the agreement would deepen economic ties and create new opportunities."
+            },
+            {
+                id: 13,
+                question: "When did the EU withdraw GSP preferences from India?",
+                options: ["2021", "2022", "2023", "2024"],
+                correct: 2,
+                explanation: "With the withdrawal of the EU's GSP preferences in 2023, the competitiveness of Indian exports to the EU has diminished."
+            },
+            {
+                id: 14,
+                question: "Which country served as a comparator for India due to similar export categories?",
+                options: ["Bangladesh", "Vietnam", "Thailand", "Indonesia"],
+                correct: 1,
+                explanation: "Vietnam, which exports similar categories of goods as India, has already concluded an FTA with the EU in 2019."
+            },
+            {
+                id: 15,
+                question: "What was the status of the Investment Protection Agreement negotiations by 2025?",
+                options: ["Concluded with FTA", "Ongoing with 5 rounds held", "Suspended", "Merged with FTA"],
+                correct: 1,
+                explanation: "Five rounds of negotiations were held between June 2022 and June 2023, with no further engagement since."
+            },
+
+            // TRADE STATISTICS & ECONOMIC IMPACT (16-30)
+            {
+                id: 16,
+                question: "What was the bilateral merchandise trade value between India and EU in 2024-25?",
+                options: ["$100 billion", "$120 billion", "$136.53 billion", "$150 billion"],
+                correct: 2,
+                explanation: "India's bilateral merchandise trade with the EU stood at $136.53 billion in 2024-25."
+            },
+            {
+                id: 17,
+                question: "What percentage of India's total exports go to the EU?",
+                options: ["10%", "15%", "17%", "20%"],
+                correct: 2,
+                explanation: "The EU accounts for approximately 17% of India's total exports."
+            },
+            {
+                id: 18,
+                question: "What percentage of EU's total overseas shipments go to India?",
+                options: ["5%", "7%", "9%", "12%"],
+                correct: 2,
+                explanation: "Exports from the EU to India constitute 9% of the bloc's total overseas shipments."
+            },
+            {
+                id: 19,
+                question: "What is the projected annual duty savings from the FTA?",
+                options: ["$2.5 billion", "$3.8 billion", "$4.7 billion", "$5.5 billion"],
+                correct: 2,
+                explanation: "The European Commission projects $4.7 billion in annual duty savings."
+            },
+            {
+                id: 20,
+                question: "By what year could EU exports potentially double under the FTA?",
+                options: ["2028", "2030", "2032", "2035"],
+                correct: 2,
+                explanation: "Exports could potentially double by 2032 according to projections."
+            },
+            {
+                id: 21,
+                question: "What percentage of EU tariff lines will eliminate duties immediately?",
+                options: ["50.4%", "60.2%", "70.4%", "80.1%"],
+                correct: 2,
+                explanation: "The EU has committed to eliminating duties on about 70.4% of tariff lines immediately."
+            },
+            {
+                id: 22,
+                question: "What percentage of India's export value is covered by immediate EU tariff elimination?",
+                options: ["80.5%", "85.2%", "90.7%", "95.3%"],
+                correct: 2,
+                explanation: "Immediate elimination covers nearly 90.7% of India's export value."
+            },
+            {
+                id: 23,
+                question: "What percentage of Indian tariff lines will offer immediate duty-free access to EU?",
+                options: ["40.2%", "49.6%", "55.8%", "62.3%"],
+                correct: 1,
+                explanation: "India has adopted a calibrated approach, offering immediate duty-free access on about 49.6% of tariff lines."
+            },
+            {
+                id: 24,
+                question: "What percentage of EU exports will India eliminate or reduce tariffs on?",
+                options: ["90.5%", "93.2%", "96.6%", "99.1%"],
+                correct: 2,
+                explanation: "India will eliminate or reduce tariffs on 96.6% of EU exports by value."
+            },
+            {
+                id: 25,
+                question: "What percentage of Indian goods will the EU reduce tariffs on?",
+                options: ["95.5%", "97.8%", "99.5%", "100%"],
+                correct: 2,
+                explanation: "The EU will reciprocate by reducing tariffs on 99.5% of Indian goods."
+            },
+            {
+                id: 26,
+                question: "What is India's total offer coverage in terms of tariff lines?",
+                options: ["85.3%", "89.7%", "92.1%", "95.4%"],
+                correct: 2,
+                explanation: "India's total offer covers around 92.1% of tariff lines and 97.5% of trade value."
+            },
+            {
+                id: 27,
+                question: "How many European companies operate in India?",
+                options: ["4,000", "5,000", "6,000", "8,000"],
+                correct: 2,
+                explanation: "With roughly 6,000 European companies operating in India, the trading relations support nearly 800,000 European jobs."
+            },
+            {
+                id: 28,
+                question: "How many European jobs are supported by EU-India trade relations?",
+                options: ["500,000", "600,000", "800,000", "1,000,000"],
+                correct: 2,
+                explanation: "The trading relations support nearly 800,000 European jobs."
+            },
+            {
+                id: 29,
+                question: "What is the EU's rank as India's trading partner?",
+                options: ["1st", "2nd", "3rd", "Largest"],
+                correct: 3,
+                explanation: "The EU is India's largest merchandise trading partner."
+            },
+            {
+                id: 30,
+                question: "What was the value of Indian exports to EU in 2024-25?",
+                options: ["$65.23 billion", "$70.45 billion", "$75.85 billion", "$82.15 billion"],
+                correct: 2,
+                explanation: "In 2024-25, Indian exports to EU were $75.85 billion and imports were $60.68 billion."
+            },
+
+            // TARIFF CONCESSIONS & SECTORS (31-50)
+            {
+                id: 31,
+                question: "What was India's original tariff on car imports before the FTA?",
+                options: ["50%", "75%", "100%", "110%"],
+                correct: 3,
+                explanation: "India, which imposes a tariff of over 100%, has agreed to initiate a gradual decline."
+            },
+            {
+                id: 32,
+                question: "To what level will India reduce car tariffs over five years?",
+                options: ["5%", "10%", "15%", "20%"],
+                correct: 1,
+                explanation: "India agreed to slash car tariffs from as much as 110% to 10% over five years."
+            },
+            {
+                id: 33,
+                question: "How many EU vehicles will get quota-based access annually?",
+                options: ["100,000", "150,000", "200,000", "250,000"],
+                correct: 3,
+                explanation: "Creating quota-based access for 250,000 EU vehicles annually."
+            },
+            {
+                id: 34,
+                question: "Which automotive segment is excluded from liberalization for the first five years?",
+                options: ["Diesel vehicles", "Luxury cars", "Electric vehicles", "Commercial vehicles"],
+                correct: 2,
+                explanation: "Electric vehicles are excluded from liberalization in the first five years after entry into force."
+            },
+            {
+                id: 35,
+                question: "Which EU automotive brands benefit most from tariff reductions?",
+                options: ["Fiat, Renault, Peugeot", "Volkswagen, Mercedes-Benz, BMW", "Volvo, Jaguar, Land Rover", "Porsche, Ferrari, Lamborghini"],
+                correct: 1,
+                explanation: "The European beneficiaries include Volkswagen, Mercedes-Benz and BMW."
+            },
+            {
+                id: 36,
+                question: "What is the minimum price threshold for cars to qualify for reduced tariffs?",
+                options: ["€10,000", "€15,000", "€20,000", "€25,000"],
+                correct: 1,
+                explanation: "The FTA reduces tariffs on cars selling above €15,000 from 100% to 10%."
+            },
+            {
+                id: 37,
+                question: "Which Indian labor-intensive sector gets immediate zero-duty access?",
+                options: ["Agriculture", "Textiles and apparel", "Automobiles", "Pharmaceuticals"],
+                correct: 1,
+                explanation: "The EU granted immediate zero-duty access for India's labor-intensive exports including textiles, apparel, leather, footwear."
+            },
+            {
+                id: 38,
+                question: "What percentage of tariff lines will see phased elimination over 5/7/10 years?",
+                options: ["25.3%", "32.7%", "39.5%", "45.2%"],
+                correct: 2,
+                explanation: "39.5% tariff lines with trade value of 63.1% placed under phased elimination over 5/7/10 years."
+            },
+            {
+                id: 39,
+                question: "Which marine product faces duties up to 26% in EU?",
+                options: ["Frozen fish", "Shrimp", "Lobster", "Tuna"],
+                correct: 1,
+                explanation: "Marine products face duties up to 26.0%, with 94.4% getting immediate duty-free access."
+            },
+            {
+                id: 40,
+                question: "Which sector has 100% immediate duty-free access for EU?",
+                options: ["Textiles", "Leather/Footwear", "Both A and B", "Automobiles"],
+                correct: 2,
+                explanation: "Both textiles and leather/footwear have 100% immediate duty-free access."
+            },
+            {
+                id: 41,
+                question: "What is the duty range for chemicals in EU?",
+                options: ["Up to 6.5%", "Up to 10.0%", "Up to 12.8%", "Up to 17.0%"],
+                correct: 2,
+                explanation: "Chemicals face duties up to 12.8%, with 59.3% getting immediate access."
+            },
+            {
+                id: 42,
+                question: "Which gems and jewellery products get 96.6% immediate duty-free access?",
+                options: ["Cut diamonds", "Gold jewellery", "All gems & jewellery", "Silver articles"],
+                correct: 2,
+                explanation: "Gems & Jewellery get 96.6% immediate duty-free access covering $2.66 billion exports."
+            },
+            {
+                id: 43,
+                question: "Which toys and sports goods get 100% immediate duty-free access?",
+                options: ["Only toys", "Only sports goods", "Both", "Neither"],
+                correct: 2,
+                explanation: "Both toys and sports goods get 100% immediate duty-free access."
+            },
+            {
+                id: 44,
+                question: "What tariff does EU impose on base metals?",
+                options: ["Up to 6.5%", "Up to 8.0%", "Up to 10.0%", "Up to 12.0%"],
+                correct: 2,
+                explanation: "Base metals face duties up to 10.0%, with 79.1% getting immediate access."
+            },
+            {
+                id: 45,
+                question: "Which agricultural products does India safeguard?",
+                options: ["Only dairy", "Dairy, poultry, wheat, rice", "Only spices", "Only fruits"],
+                correct: 1,
+                explanation: "India has safeguarded sensitive sectors including beef and poultry, dairy products, cereals (especially rice and wheat), fruits and vegetables, nuts, edible oils, tea, coffee, spices, tobacco."
+            },
+            {
+                id: 46,
+                question: "Which products has EU excluded from tariff concessions?",
+                options: ["Electronics", "Meat, dairy, honey, rice, sugar, tobacco", "Pharmaceuticals", "Machinery"],
+                correct: 1,
+                explanation: "The EU has excluded items such as meat and meat offal, dairy products, honey, rice, sugar, tobacco."
+            },
+            {
+                id: 47,
+                question: "What is the tariff range for apparel and clothing?",
+                options: ["Up to 8%", "Up to 10%", "Up to 12%", "Up to 15%"],
+                correct: 2,
+                explanation: "Apparel and clothing face duties up to 12.0%, with 100% immediate duty-free access."
+            },
+            {
+                id: 48,
+                question: "Which Indian auto companies opposed tariff reductions?",
+                options: ["Maruti and Hyundai", "Tata Motors and Mahindra & Mahindra", "Honda and Toyota", "Ford and GM"],
+                correct: 1,
+                explanation: "Tata Motors and Mahindra & Mahindra claim they want to reap benefits in the EV sector where they have massive investments."
+            },
+            {
+                id: 49,
+                question: "What safeguard mechanism exists for sensitive products?",
+                options: ["Price triggers", "Volume triggers", "Both", "None"],
+                correct: 2,
+                explanation: "The agreement includes safeguard mechanisms with both price and volume triggers."
+            },
+            {
+                id: 50,
+                question: "Which EU demand on wines and spirits was accepted?",
+                options: ["Zero tariff immediately", "Gradual reduction over 7 years", "Quota-based access", "No change"],
+                correct: 1,
+                explanation: "The EU's demands for lower tariffs on wines and spirits found a way in the FTA with gradual reduction."
+            },
+
+            // SERVICES & DIGITAL TRADE (51-65)
+            {
+                id: 51,
+                question: "What percentage of EU's GVA comes from services?",
+                options: ["65%", "70%", "73%", "78%"],
+                correct: 2,
+                explanation: "Services contribute around 73% of Gross Value Added (GVA) in EU."
+            },
+            {
+                id: 52,
+                question: "What percentage of India's GVA comes from services?",
+                options: ["45%", "50%", "55%", "60%"],
+                correct: 2,
+                explanation: "Services contribute 55% of Gross Value Added (GVA) in India."
+            },
+            {
+                id: 53,
+                question: "How many service subsectors has EU committed to open?",
+                options: ["100", "120", "144", "168"],
+                correct: 2,
+                explanation: "The EU committed to opening 144 subsectors — particularly IT, professional services and education."
+            },
+            {
+                id: 54,
+                question: "Which GATS mode covers cross-border services like ITeS/BPO?",
+                options: ["Mode 1", "Mode 2", "Mode 3", "Mode 4"],
+                correct: 0,
+                explanation: "Mode 1 covers cross-border services like Information Technology Enabled Services/Business Process Outsourcing."
+            },
+            {
+                id: 55,
+                question: "Which GATS mode covers movement of natural persons?",
+                options: ["Mode 1", "Mode 2", "Mode 3", "Mode 4"],
+                correct: 3,
+                explanation: "Mode 4 covers movement of natural persons like software professionals."
+            },
+            {
+                id: 56,
+                question: "What does Mode 3 services refer to?",
+                options: ["Cross-border supply", "Consumption abroad", "Commercial presence", "Presence of natural persons"],
+                correct: 2,
+                explanation: "Mode 3 services refer to commercial presence like establishment of banks and hotels."
+            },
+            {
+                id: 57,
+                question: "What is the EU's position on data flows?",
+                options: ["Data localization required", "Free flow of data with privacy safeguards", "Complete data sovereignty", "No data transfer allowed"],
+                correct: 1,
+                explanation: "The EU wants unrestricted cross-border flow of data with privacy safeguards aligned with GDPR."
+            },
+            {
+                id: 58,
+                question: "What is India seeking regarding data protection?",
+                options: ["Complete data localization", "Recognition as 'data-secure' country", "Exemption from GDPR", "Bilateral data agreement"],
+                correct: 1,
+                explanation: "India is seeking recognition as a 'data-secure' country under the EU's GDPR regime."
+            },
+            {
+                id: 59,
+                question: "Which Indian law governs digital personal data protection?",
+                options: ["IT Act 2000", "Digital Personal Data Protection Act, 2023", "Cyber Security Act", "Privacy Bill 2019"],
+                correct: 1,
+                explanation: "India has enacted the Digital Personal Data Protection Act, 2023."
+            },
+            {
+                id: 60,
+                question: "What does the FTA's digital trade chapter cover?",
+                options: ["Only e-commerce", "E-invoicing, e-authentication, paperless trade", "Only data localization", "Only consumer protection"],
+                correct: 1,
+                explanation: "Digital trade provisions cover e-invoicing, e-authentication, e-contracts, paperless trade, online consumer protection, spam regulation, digital identities, and open government data."
+            },
+            {
+                id: 61,
+                question: "What is the status of the India-EU Investment Protection Agreement?",
+                options: ["Concluded with FTA", "Separate negotiations stalled", "Merged into FTA", "Not being negotiated"],
+                correct: 1,
+                explanation: "Five rounds were held between June 2022 and June 2023, with no further engagement since."
+            },
+            {
+                id: 62,
+                question: "How many rounds of Geographical Indications negotiations were completed?",
+                options: ["4", "5", "6", "7"],
+                correct: 2,
+                explanation: "Six rounds of negotiations have been completed between June 2022 and March 2024."
+            },
+            {
+                id: 63,
+                question: "What does the FTA provide for professional mobility?",
+                options: ["No provisions", "Uncapped mobility for students and researchers", "Only business visas", "Only tourist visas"],
+                correct: 1,
+                explanation: "The FTA's mobility pact includes commitment to 'uncapped mobility' for students and researchers."
+            },
+            {
+                id: 64,
+                question: "Which sectors show largest predicted change in services trade?",
+                options: ["Tourism", "Financial services", "Education", "Healthcare"],
+                correct: 1,
+                explanation: "The FTA is predicted to substantially increase services trade, with the largest change in financial services."
+            },
+            {
+                id: 65,
+                question: "What is the EU's demand regarding India's banking sector?",
+                options: ["Complete liberalization", "Further liberalization of FDI rules", "Nationalization", "No change"],
+                correct: 1,
+                explanation: "The EU seeks further liberalization of FDI rules in financial services, i.e., the insurance and banking sectors."
+            },
+
+            // RULES OF ORIGIN & TECHNICAL BARRIERS (66-80)
+            {
+                id: 66,
+                question: "What does ROO stand for in trade agreements?",
+                options: ["Return on Ownership", "Rules of Origin", "Rate of Operation", "Regulation of Output"],
+                correct: 1,
+                explanation: "ROO stands for Rules of Origin."
+            },
+            {
+                id: 67,
+                question: "What is 'Wholly Obtained' (WO) criterion?",
+                options: ["Goods with 50% local content", "Goods entirely produced in one country", "Goods processed in multiple countries", "Goods with foreign technology"],
+                correct: 1,
+                explanation: "Wholly Obtained applies to goods entirely produced in one country (e.g., agricultural products, minerals)."
+            },
+            {
+                id: 68,
+                question: "What does CTC stand for in origin rules?",
+                options: ["Cost to Consumer", "Change in Tariff Classification", "Common Trade Category", "Customs Tariff Code"],
+                correct: 1,
+                explanation: "CTC stands for Change in Tariff Classification."
+            },
+            {
+                id: 69,
+                question: "What are the three scenarios under CTC?",
+                options: ["CC, CTH, CTSH", "WO, VA, SP", "HS, HTS, SITC", "FOB, CIF, DDP"],
+                correct: 0,
+                explanation: "The three scenarios are CC (Change in Chapter), CTH (Change in Tariff Heading), and CTSH (Change in Tariff Sub-heading)."
+            },
+            {
+                id: 70,
+                question: "What does VA stand for in origin determination?",
+                options: ["Value Added", "Volume Assessment", "Variable Adjustment", "Verification Authority"],
+                correct: 0,
+                explanation: "VA stands for Value Addition - a minimum percentage of value must be added in the FTA member country."
+            },
+            {
+                id: 71,
+                question: "What are maxNOM and minQVC?",
+                options: ["Trade organizations", "Value addition criteria", "Quality standards", "Shipping terms"],
+                correct: 1,
+                explanation: "maxNOM (maximum value of non-originating material) and minQVC (minimum value of qualifying value content) are value addition criteria."
+            },
+            {
+                id: 72,
+                question: "What are QCOs that EU raised concerns about?",
+                options: ["Quantity Control Orders", "Quality Control Orders", "Quota Compliance Orders", "Quick Clearance Orders"],
+                correct: 1,
+                explanation: "The EU raised concerns over India's Quality Control Orders (QCOs), labelling them as non-tariff barriers."
+            },
+            {
+                id: 73,
+                question: "What did EU propose regarding QCOs?",
+                options: ["Elimination", "Streamlining certification and accrediting EU bodies", "Stricter enforcement", "No change"],
+                correct: 1,
+                explanation: "EU proposed streamlining the certification process by improving online application system and accrediting EU Conformity Assessment Bodies."
+            },
+            {
+                id: 74,
+                question: "What are SPS measures?",
+                options: ["Sanitary and Phytosanitary", "Standard Product Specifications", "Special Pricing System", "Strategic Partnership Status"],
+                correct: 0,
+                explanation: "SPS stands for Sanitary and Phytosanitary measures."
+            },
+            {
+                id: 75,
+                question: "What are TBT in trade agreements?",
+                options: ["Technical Barriers to Trade", "Tariff Based Taxation", "Trade Balance Target", "Total Bilateral Trade"],
+                correct: 0,
+                explanation: "TBT stands for Technical Barriers to Trade."
+            },
+            {
+                id: 76,
+                question: "What is cumulation in ROO?",
+                options: ["Adding up tariffs", "Using materials from partner countries as originating", "Total trade value", "Accumulated duties"],
+                correct: 1,
+                explanation: "Cumulation allows using materials from partner countries as if they were originating materials."
+            },
+            {
+                id: 77,
+                question: "What is diagonal cumulation?",
+                options: ["Bilateral trade only", "Extended to multiple countries with same FTA", "Only for textiles", "Only for agriculture"],
+                correct: 1,
+                explanation: "Diagonal cumulation extends cumulation to multiple countries that have the same FTA with the importing country."
+            },
+            {
+                id: 78,
+                question: "What is full cumulation?",
+                options: ["100% local content", "Processing in any partner country counts", "No foreign materials", "Complete exemption"],
+                correct: 1,
+                explanation: "Full cumulation allows processing carried out in any partner country to count as originating."
+            },
+            {
+                id: 79,
+                question: "What is the purpose of origin verification?",
+                options: ["Increase tariffs", "Ensure compliance with ROO", "Block imports", "Collect statistics"],
+                correct: 1,
+                explanation: "Origin verification ensures that products meet the Rules of Origin criteria."
+            },
+            {
+                id: 80,
+                question: "What documents prove origin?",
+                options: ["Invoice only", "Statement on origin or origin declaration", "Bank guarantee", "Shipping bill only"],
+                correct: 1,
+                explanation: "Origin can be proved by Statement on Origin or Origin Declaration."
+            },
+
+            // SUSTAINABILITY, CLIMATE & CBAM (81-90)
+            {
+                id: 81,
+                question: "What does TSD chapter stand for?",
+                options: ["Trade and Sustainable Development", "Technical Standards Division", "Tariff and Subsidy Determination", "Trade Security Directive"],
+                correct: 0,
+                explanation: "TSD stands for Trade and Sustainable Development chapter."
+            },
+            {
+                id: 82,
+                question: "What is CBAM?",
+                options: ["Carbon Border Adjustment Mechanism", "Common Business Agreement Model", "Cross-Border Access Method", "Climate Balance Assessment Measure"],
+                correct: 0,
+                explanation: "CBAM stands for Carbon Border Adjustment Mechanism."
+            },
+            {
+                id: 83,
+                question: "Which Indian exports face CBAM tariffs?",
+                options: ["Textiles and pharmaceuticals", "Steel, aluminium and cement", "Software and services", "Agricultural products"],
+                correct: 1,
+                explanation: "Steel, aluminium and cement making their way from India to the EU will be slapped with tariffs of 20–35% under CBAM."
+            },
+            {
+                id: 84,
+                question: "What is the CBAM tariff range for Indian exports?",
+                options: ["5-10%", "10-15%", "20-35%", "40-50%"],
+                correct: 2,
+                explanation: "CBAM imposes tariffs of 20–35% on covered products."
+            },
+            {
+                id: 85,
+                question: "Did the FTA include CBAM exemptions for India?",
+                options: ["Yes, complete exemption", "Yes, partial exemption", "No, but with MFN assurance", "No mention of CBAM"],
+                correct: 2,
+                explanation: "The FTA does not include special CBAM flexibilities, but India secured a forward-looking most-favoured nation assurance."
+            },
+            {
+                id: 86,
+                question: "How much EU funding is pledged for India's emission reduction?",
+                options: ["$290 million", "$390 million", "$590 million", "$790 million"],
+                correct: 2,
+                explanation: "Brussels pledged $590 million to help India reduce emissions."
+            },
+            {
+                id: 87,
+                question: "What happens to EV tariffs in the first five years?",
+                options: ["Immediate zero tariff", "Gradual reduction", "Excluded from liberalization", "25% tariff"],
+                correct: 2,
+                explanation: "Electric vehicles are excluded from liberalization in the first five years after entry into force."
+            },
+            {
+                id: 88,
+                question: "What is the Paris Agreement status in the FTA?",
+                options: ["Essential element", "Not mentioned", "Commitment without essential status", "Binding dispute settlement"],
+                correct: 2,
+                explanation: "Unlike agreements with Indonesia and Mercosur, the EU-India FTA does not grant 'essential element' status to the Paris Agreement."
+            },
+            {
+                id: 89,
+                question: "Is the TSD chapter subject to binding dispute settlement?",
+                options: ["Yes", "No", "Only for climate", "Only for labor"],
+                correct: 1,
+                explanation: "The TSD chapter is not subject to binding dispute settlement."
+            },
+            {
+                id: 90,
+                question: "What is non-regression in TSD chapters?",
+                options: ["Moving backward on standards", "Not lowering standards below current levels", "No regulation", "Regression analysis"],
+                correct: 1,
+                explanation: "Non-regression clause commits parties not to lower standards below current levels."
+            },
+
+            // INSTITUTIONAL & LEGAL PROVISIONS (91-100)
+            {
+                id: 91,
+                question: "When does the FTA enter into force?",
+                options: ["Immediately after signing", "After ratification by both parties", "First day of second month after exchange of notifications", "January 1, 2027"],
+                correct: 2,
+                explanation: "The trade deal will enter into force on the first day of the second month following the date of exchange of written notifications."
+            },
+            {
+                id: 92,
+                question: "What is the duration of the India-EU FTA?",
+                options: ["10 years", "25 years", "Indefinite", "Subject to annual renewal"],
+                correct: 2,
+                explanation: "The India-EU trade deal is valid for indefinite duration."
+            },
+            {
+                id: 93,
+                question: "How can the FTA be terminated?",
+                options: ["Immediately without notice", "By written notification with specified period", "Only by mutual agreement", "Cannot be terminated"],
+                correct: 1,
+                explanation: "Either Party may terminate the trade deal by providing written notification, with termination taking effect after the period specified."
+            },
+            {
+                id: 94,
+                question: "Can the FTA be amended?",
+                options: ["No", "Only by court order", "By written agreement between parties", "Automatically every 5 years"],
+                correct: 2,
+                explanation: "The trade deal may be amended by written agreement between India and the EU."
+            },
+            {
+                id: 95,
+                question: "How often is the FTA reviewed?",
+                options: ["Annually", "Every 3 years", "Every 5 years", "Every 10 years"],
+                correct: 2,
+                explanation: "The trade deal provides for a general review by the Joint Committee within five years of its entry into force and thereafter every five years."
+            },
+            {
+                id: 96,
+                question: "What is the role of the Joint Committee?",
+                options: ["Only ceremonial", "Adopt decisions to amend specific parts", "Impose tariffs", "Set exchange rates"],
+                correct: 1,
+                explanation: "The Joint Committee is empowered to adopt decisions to amend specific parts of the Agreement."
+            },
+            {
+                id: 97,
+                question: "In how many languages will the FTA be published?",
+                options: ["Only English", "English and Hindi", "English, Hindi and EU official languages", "All UN languages"],
+                correct: 2,
+                explanation: "The trade deal will be published in English, Hindi, and the official languages of the European Union."
+            },
+            {
+                id: 98,
+                question: "Which language prevails in case of divergence?",
+                options: ["Hindi", "French", "English", "All equally authentic"],
+                correct: 2,
+                explanation: "In case of divergence of interpretation, English will prevail."
+            },
+            {
+                id: 99,
+                question: "What is the dispute settlement mechanism?",
+                options: ["WTO only", "Investment Court System", "State-to-state dispute settlement", "No mechanism"],
+                correct: 2,
+                explanation: "The FTA includes state-to-state dispute settlement mechanisms."
+            },
+            {
+                id: 100,
+                question: "What is the significance of the India-EU FTA globally?",
+                options: ["Bilateral only", "Creates world's largest free trade zone", "Only affects Asia", "Limited to goods trade"],
+                correct: 1,
+                explanation: "The deal creates the world's largest free trade zone, encompassing two billion people and nearly 25% of global GDP."
+            }
+        ];
+
+        let userAnswers = {};
+        let markedQuestions = new Set();
+
+        function startQuiz() {
+            document.getElementById('welcomeScreen').classList.add('hidden');
+            document.getElementById('quizInterface').classList.remove('hidden');
+            renderQuestions();
+            updateProgress();
+        }
+
+        function showWelcome() {
+            document.getElementById('welcomeScreen').classList.remove('hidden');
+            document.getElementById('quizInterface').classList.add('hidden');
+        }
+
+        function renderQuestions(filter = 'all') {
+            const container = document.getElementById('questionsContainer');
+            container.innerHTML = '';
+
+            questions.forEach((q, index) => {
+                if (filter === 'unanswered' && userAnswers[q.id] !== undefined) return;
+                if (filter === 'review' && !markedQuestions.has(q.id)) return;
+
+                const card = document.createElement('div');
+                card.className = 'question-card bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-500';
+                card.id = `question-${q.id}`;
+                
+                const isAnswered = userAnswers[q.id] !== undefined;
+                const isMarked = markedQuestions.has(q.id);
+                
+                let optionsHtml = '';
+                q.options.forEach((opt, idx) => {
+                    const isSelected = userAnswers[q.id] === idx;
+                    const isCorrect = q.correct === idx;
+                    let bgClass = '';
+                    
+                    if (isAnswered) {
+                        if (isCorrect) bgClass = 'correct';
+                        else if (isSelected && !isCorrect) bgClass = 'incorrect';
+                    }
+                    
+                    optionsHtml += `
+                        <label class="option-label flex items-center p-3 rounded-lg border ${bgClass} ${isSelected ? 'border-blue-500 bg-blue-50' : 'border-gray-200'} mb-2">
+                            <input type="radio" name="q${q.id}" value="${idx}" 
+                                ${isSelected ? 'checked' : ''} 
+                                onchange="selectOption(${q.id}, ${idx})"
+                                class="w-4 h-4 text-blue-600 mr-3">
+                            <span class="option-text">${String.fromCharCode(65 + idx)}. ${opt}</span>
+                        </label>
+                    `;
+                });
+
+                card.innerHTML = `
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="flex items-center gap-3">
+                            <span class="bg-blue-100 text-blue-800 text-sm font-bold px-3 py-1 rounded-full">Q${index + 1}</span>
+                            <h3 class="text-lg font-semibold text-gray-800">${q.question}</h3>
+                        </div>
+                        <button onclick="toggleMark(${q.id})" class="text-sm px-3 py-1 rounded-full ${isMarked ? 'bg-purple-100 text-purple-700' : 'bg-gray-100 text-gray-600'} hover:bg-purple-200 transition">
+                            ${isMarked ? '★ Marked' : '☆ Mark'}
+                        </button>
+                    </div>
+                    <div class="space-y-2 mb-4">
+                        ${optionsHtml}
+                    </div>
+                    ${isAnswered ? `
+                        <div class="bg-gray-50 p-4 rounded-lg text-sm text-gray-700 border-l-4 ${userAnswers[q.id] === q.correct ? 'border-green-500' : 'border-red-500'}">
+                            <strong>${userAnswers[q.id] === q.correct ? '✓ Correct!' : '✗ Incorrect'}</strong><br>
+                            ${q.explanation}
+                        </div>
+                    ` : ''}
+                `;
+                
+                container.appendChild(card);
+            });
+        }
+
+        function selectOption(qid, option) {
+            userAnswers[qid] = option;
+            renderQuestions(document.querySelector('.bg-blue-600') ? 'all' : 
+                          document.querySelector('.bg-yellow-600') ? 'unanswered' : 'review');
+            updateProgress();
+        }
+
+        function toggleMark(qid) {
+            if (markedQuestions.has(qid)) {
+                markedQuestions.delete(qid);
+            } else {
+                markedQuestions.add(qid);
+            }
+            renderQuestions(document.querySelector('.bg-purple-600') ? 'review' : 'all');
+        }
+
+        function showAll() {
+            renderQuestions('all');
+        }
+
+        function showUnanswered() {
+            renderQuestions('unanswered');
+        }
+
+        function showReview() {
+            renderQuestions('review');
+        }
+
+        function updateProgress() {
+            const answered = Object.keys(userAnswers).length;
+            const percentage = (answered / questions.length) * 100;
+            document.getElementById('progressBar').style.width = percentage + '%';
+            
+            let correct = 0;
+            Object.entries(userAnswers).forEach(([qid, ans]) => {
+                const q = questions.find(q => q.id == qid);
+                if (q && q.correct === ans) correct++;
+            });
+            
+            document.getElementById('scoreDisplay').textContent = `${correct}/${questions.length}`;
+        }
+
+        function submitQuiz() {
+            let correct = 0;
+            let incorrect = 0;
+            let unanswered = 0;
+
+            questions.forEach(q => {
+                if (userAnswers[q.id] === undefined) {
+                    unanswered++;
+                } else if (userAnswers[q.id] === q.correct) {
+                    correct++;
+                } else {
+                    incorrect++;
+                }
+            });
+
+            const percentage = Math.round((correct / questions.length) * 100);
+            
+            document.getElementById('finalScore').textContent = percentage + '%';
+            document.getElementById('correctCount').textContent = correct;
+            document.getElementById('incorrectCount').textContent = incorrect;
+            document.getElementById('unansweredCount').textContent = unanswered;
+            
+            let message = '';
+            if (percentage >= 90) message = 'Outstanding! You are an expert on India-EU FTA! 🌟';
+            else if (percentage >= 70) message = 'Great job! You have solid knowledge of the agreement. 👏';
+            else if (percentage >= 50) message = 'Good effort! Keep studying the details. 📚';
+            else message = 'Keep learning! Review the material and try again. 💪';
+            
+            document.getElementById('resultMessage').textContent = message;
+            document.getElementById('resultsModal').classList.remove('hidden');
+            
+            renderQuestions('all');
+        }
+
+        function closeResults() {
+            document.getElementById('resultsModal').classList.add('hidden');
+        }
+
+        // Initialize with welcome screen visible
+        // No auto-init needed as welcome screen is shown by default
+    </script>
+</body>
+</html>
